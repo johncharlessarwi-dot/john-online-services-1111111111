@@ -100,3 +100,6 @@ footer{padding:2rem 0;color:var(--muted)}
 @media(max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr) minmax(260px,360px)}.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.page{padding:.75rem}.topbar{flex-wrap:wrap}.topbar nav{order:3;width:100%;overflow-x:auto;gap:.4rem}.hero{min-height:auto;padding:3rem 0}.hero-grid{grid-template-columns:1fr}.service-grid{grid-template-columns:1fr}.services-head{align-items:flex-start;flex-direction:column}.actions{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+
+/* Form feedback and interaction states */
+:where(input,select,textarea)::placeholder{color:var(--muted);opacity:1}:where(button:disabled){opacity:.55;cursor:not-allowed}.service-card:focus-within{border-color:var(--gold);box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 18%,transparent)}
