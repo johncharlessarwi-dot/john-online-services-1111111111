@@ -92,3 +92,11 @@ footer{padding:2rem 0;color:var(--muted)}
 .pdf-icon{color:var(--gold)}
 @media(max-width:1000px){.service-grid{grid-template-columns:repeat(2,1fr)}.hero-grid{grid-template-columns:1fr}}
 @media(max-width:640px){.service-grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}nav{display:none}}
+/* Mobile-first polish and accessible focus states */
+:where(a,button,input,select,textarea,[role="button"]):focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn{min-height:46px;display:inline-flex;align-items:center;justify-content:center}
+.service-card{min-width:0;transition:transform .2s ease,box-shadow .2s ease}
+.service-card:hover{transform:translateY(-3px);box-shadow:0 24px 55px rgba(3,43,102,.13)}
+@media(max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr) minmax(260px,360px)}.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.page{padding:.75rem}.topbar{flex-wrap:wrap}.topbar nav{order:3;width:100%;overflow-x:auto;gap:.4rem}.hero{min-height:auto;padding:3rem 0}.hero-grid{grid-template-columns:1fr}.service-grid{grid-template-columns:1fr}.services-head{align-items:flex-start;flex-direction:column}.actions{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
