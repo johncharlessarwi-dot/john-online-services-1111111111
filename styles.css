@@ -103,3 +103,7 @@ footer{padding:2rem 0;color:var(--muted)}
 
 /* Form feedback and interaction states */
 :where(input,select,textarea)::placeholder{color:var(--muted);opacity:1}:where(button:disabled){opacity:.55;cursor:not-allowed}.service-card:focus-within{border-color:var(--gold);box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 18%,transparent)}
+
+/* Typography and content layout refinements */
+:where(h1,h2,h3){text-wrap:balance}:where(p,li){text-wrap:pretty}.hero-copy,.service-card{min-width:0}
+
