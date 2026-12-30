@@ -69,6 +69,7 @@ export default function RootLayout({
         />
       </head>
       <body suppressHydrationWarning className="antialiased">
+        <script src="/christmas-theme/christmas-theme.js" defer />
         <div vaul-drawer-wrapper="">{children}</div>
       
 <p style={{ textAlign: "center", padding: "0.75rem" }}>
